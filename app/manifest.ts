@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "I cooked this",
     short_name: "I cooked this",
     description:
-      "Pantry-first recipe search with allergen filtering, streaks, and chef levels.",
+      "Field kit for the Pantry Rescue Chef — allergen-safe meals from what's already in the cupboard.",
     start_url: "/",
     display: "standalone",
     background_color: "#0a0a0a",

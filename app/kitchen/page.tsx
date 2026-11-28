@@ -14,10 +14,10 @@ export default function KitchenPage() {
     <PageContainer wide>
       <header className="mb-6 md:mb-8">
         <h1 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
-          My Kitchen
+          Career
         </h1>
         <p className="mt-1 text-muted-foreground md:text-lg">
-          Levels, streaks, badges, and meals you cooked.
+          Career levels, streaks, badges, and meals you rescued.
         </p>
       </header>
 
@@ -28,7 +28,7 @@ export default function KitchenPage() {
           <div className="space-y-6">
             <section className="rounded-2xl border border-border bg-card p-4 shadow-sm md:p-6">
               <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-                Chef level
+                Career level
               </p>
               <h2 className="mt-1 font-heading text-2xl font-semibold md:text-3xl">
                 {level.level.name}
@@ -52,7 +52,7 @@ export default function KitchenPage() {
                       : "Max level"}
                   </span>
                 </div>
-                <Progress value={level.progress} aria-label="Progress to next chef level" />
+                <Progress value={level.progress} aria-label="Progress to next career level" />
               </div>
             </section>
 
@@ -91,11 +91,11 @@ export default function KitchenPage() {
 
           <section aria-labelledby="history-heading">
             <h2 id="history-heading" className="mb-3 font-heading text-lg font-semibold">
-              Cooked history
+              Rescue history
             </h2>
             {progress.cooked.length === 0 ? (
               <p className="text-sm text-muted-foreground">
-                Nothing cooked yet — find a recipe and tap &quot;I cooked this&quot;.
+                Nothing rescued yet — find a recipe and tap &quot;I cooked this&quot;.
               </p>
             ) : (
               <ul className="grid grid-cols-1 gap-3 sm:grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))]">
@@ -121,7 +121,7 @@ export default function KitchenPage() {
                       <p className="text-sm text-muted-foreground">{item.date}</p>
                       <p className="text-xs text-muted-foreground">
                         +{item.pointsEarned ?? 10} pts
-                        {item.fromMystery ? " · Mystery Basket" : ""}
+                        {item.fromMystery ? " · Mission" : ""}
                       </p>
                     </div>
                   </li>

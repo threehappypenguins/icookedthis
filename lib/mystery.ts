@@ -33,7 +33,7 @@ function shuffle<T>(items: T[]): T[] {
   return pool;
 }
 
-/** Allergen-safe pantry items eligible for a mystery basket. */
+/** Allergen-safe pantry items eligible for a cupboard mission. */
 export function eligibleMysteryIngredients(
   allergens: Intolerance[],
   pantryIds: string[],
@@ -51,7 +51,7 @@ export function eligibleMysteryIngredients(
 }
 
 /**
- * Draw a Chopped-style basket from the user's pantry only.
+ * Draw a cupboard mission from the user's pantry only.
  * Prefers real food; allows at most one spice/condiment/baking item.
  */
 export function drawMysteryBasket(

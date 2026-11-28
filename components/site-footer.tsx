@@ -6,8 +6,10 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-8 text-sm text-muted-foreground md:px-6 lg:px-8">
         <div className="grid gap-6 md:grid-cols-2 md:gap-10">
           <p>
-            Filters are based on Spoonacular data and are not a guarantee. Always check
-            ingredient labels.
+            <span className="font-heading font-semibold text-foreground">I cooked this</span>
+            {" — "}
+            field kit for the Pantry Rescue Chef. Filters are based on Spoonacular data and are not
+            a guarantee. Always check ingredient labels.
           </p>
           <div>
             <p>

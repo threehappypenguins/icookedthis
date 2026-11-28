@@ -10,8 +10,8 @@ export const NAV_LINKS = [
   { href: "/", label: "Home", icon: Home },
   { href: "/pantry", label: "Pantry", icon: Refrigerator },
   { href: "/recipes", label: "Recipes", icon: CookingPot },
-  { href: "/mystery", label: "Mystery", icon: Sparkles },
-  { href: "/kitchen", label: "Kitchen", icon: ChefHat },
+  { href: "/mystery", label: "Missions", icon: Sparkles },
+  { href: "/kitchen", label: "Career", icon: ChefHat },
 ] as const;
 
 function isActive(pathname: string, href: string) {

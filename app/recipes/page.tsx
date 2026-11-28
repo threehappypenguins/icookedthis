@@ -132,7 +132,7 @@ export default function RecipesPage() {
           Recipes
         </h1>
         <p className="mt-1 text-muted-foreground md:text-lg">
-          Safe matches for your pantry and allergens.
+          Rescue options from this pantry — filtered for household allergens.
         </p>
       </header>
 

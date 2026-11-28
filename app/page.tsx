@@ -43,40 +43,84 @@ export default function HomePage() {
             <h1 className="font-heading text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
               I cooked this
             </h1>
+            <p className="mt-3 font-heading text-2xl font-semibold tracking-tight text-primary sm:text-3xl md:text-4xl">
+              Pantry Rescue Chef
+            </p>
             <p className="mt-4 max-w-lg text-base text-foreground/90 sm:text-lg md:text-xl">
-              Tap what&apos;s in your pantry, set your allergens, and find recipes that are safe to
-              cook tonight.
+              Walk into a kitchen, read the cupboards, and turn whatever is left into allergen-safe
+              meals — so families eat well and less food gets wasted.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Button asChild size="lg" className="min-h-12 px-8 text-base">
-                <Link href="/pantry">Open my pantry</Link>
+                <Link href="/pantry">Start a rescue</Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="min-h-12 px-8 text-base">
-                <Link href="/mystery">Try Mystery Basket</Link>
+                <Link href="/mystery">Take a mission</Link>
               </Button>
             </div>
           </div>
         </div>
       </section>
 
+      <section
+        aria-labelledby="about-job-heading"
+        className="border-y border-border/60 bg-card/50"
+      >
+        <div className="mx-auto w-full max-w-6xl px-4 py-12 md:px-6 md:py-16 lg:px-8">
+          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
+            About this job
+          </p>
+          <h2
+            id="about-job-heading"
+            className="mt-2 font-heading text-2xl font-semibold md:text-4xl"
+          >
+            Pantry Rescue Chef
+          </h2>
+          <div className="mt-6 grid gap-8 md:grid-cols-2 md:gap-12">
+            <div>
+              <h3 className="font-heading text-lg font-semibold md:text-xl">What they do</h3>
+              <p className="mt-3 text-base leading-relaxed text-muted-foreground md:text-lg">
+                A Pantry Rescue Chef visits a household, inventories what&apos;s already in the
+                cupboards and fridge, respects every allergen and intolerance, and builds real meals
+                from those leftovers. The goal is dinner tonight — and less food thrown away
+                tomorrow.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-heading text-lg font-semibold md:text-xl">Who needs them</h3>
+              <p className="mt-3 text-base leading-relaxed text-muted-foreground md:text-lg">
+                Busy families staring at a full pantry with &quot;nothing to eat,&quot; households
+                managing allergies, and anyone who hates wasting groceries but doesn&apos;t know how
+                to turn odds and ends into a safe, decent meal.
+              </p>
+            </div>
+          </div>
+          <p className="mt-8 max-w-3xl text-base leading-relaxed text-foreground/90 md:text-lg">
+            <span className="font-heading font-semibold">I cooked this</span> is the field kit for
+            the job: log the pantry, lock in allergens, pull safe recipes, run cupboard missions,
+            and level up your career with every meal rescued.
+          </p>
+        </div>
+      </section>
+
       <section className="mx-auto w-full max-w-6xl px-4 py-12 md:px-6 md:py-16 lg:px-8">
-        <h2 className="font-heading text-2xl font-semibold md:text-3xl">How it works</h2>
+        <h2 className="font-heading text-2xl font-semibold md:text-3xl">How the kit works</h2>
         <ol className="mt-6 grid gap-6 sm:grid-cols-3">
           {[
             {
               step: "1",
-              title: "Set allergens",
-              body: "Choose once — they filter every search automatically.",
+              title: "Log allergens",
+              body: "Set the household profile once — every rescue stays filtered.",
             },
             {
               step: "2",
-              title: "Tap your pantry",
-              body: "Chip-pick ingredients. No typing required.",
+              title: "Inventory the pantry",
+              body: "Tap what's on hand. No shopping list required.",
             },
             {
               step: "3",
-              title: "Cook & level up",
-              body: "Earn points, streaks, badges, and chef levels.",
+              title: "Rescue & level up",
+              body: "Cook the meal, cut waste, and climb your career levels.",
             },
           ].map((item) => (
             <li

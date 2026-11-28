@@ -53,7 +53,7 @@ export default function SettingsPage() {
               className="min-h-11 w-full"
               onClick={() => {
                 loadDemoData();
-                setMessage("Demo data loaded. Opening My Kitchen…");
+                setMessage("Demo data loaded. Opening Career…");
                 window.setTimeout(() => router.push("/kitchen"), 400);
               }}
             >

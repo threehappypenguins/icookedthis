@@ -46,7 +46,8 @@ export default function PantryPage() {
             Pantry
           </h1>
           <p className="mt-1 text-muted-foreground md:text-lg">
-            Tap what you have. We&apos;ll find allergen-safe recipes.
+            Inventory the cupboards. We&apos;ll rescue allergen-safe meals from what&apos;s already
+            there.
           </p>
         </div>
         <ClearPantryButton count={pantry.selectedIds.length} onClear={clearAll} />

@@ -20,17 +20,17 @@ export function SelectedTray({
       className="mt-10 border-t border-border pt-8"
     >
       <h2 id="pantry-search-heading" className="font-heading text-lg font-semibold md:text-xl">
-        Ready to cook?
+        Ready to rescue?
       </h2>
 
       {selectedCount === 0 ? (
         <p className="mt-2 text-sm text-muted-foreground md:text-base">
-          Select at least one ingredient above, then find recipes.
+          Select at least one ingredient above, then find rescue recipes.
         </p>
       ) : (
         <p className="mt-2 text-sm text-muted-foreground md:text-base">
-          {selectedCount} ingredient{selectedCount === 1 ? "" : "s"} selected. Recipes can use any
-          of them — they don&apos;t need to include every item.
+          {selectedCount} ingredient{selectedCount === 1 ? "" : "s"} inventoried. Recipes can use
+          any of them — they don&apos;t need to include every item.
         </p>
       )}
 

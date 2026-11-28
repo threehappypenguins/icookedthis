@@ -115,10 +115,10 @@ export type ChefLevel = {
 };
 
 export const CHEF_LEVELS: ChefLevel[] = [
-  { id: "newbie", name: "Kitchen Newbie", minPoints: 0 },
-  { id: "line-cook", name: "Line Cook", minPoints: 30 },
-  { id: "sous-chef", name: "Sous Chef", minPoints: 80 },
-  { id: "head-chef", name: "Head Chef", minPoints: 150 },
+  { id: "newbie", name: "Rookie Rescuer", minPoints: 0 },
+  { id: "line-cook", name: "Pantry Scout", minPoints: 30 },
+  { id: "sous-chef", name: "Rescue Chef", minPoints: 80 },
+  { id: "head-chef", name: "Lead Rescuer", minPoints: 150 },
 ];
 
 export function getChefLevel(points: number): ChefLevel {
@@ -175,20 +175,20 @@ export function computeBadges(cooked: CookedRecord[]): Badge[] {
   return [
     {
       id: "first-meal",
-      name: "First Meal",
-      description: "Cook your first recipe",
+      name: "First Rescue",
+      description: "Complete your first pantry rescue meal",
       earned: cooked.length >= 1,
     },
     {
       id: "five-night-streak",
-      name: "5-Night Streak",
-      description: "Cook on 5 consecutive days",
+      name: "5-Day Streak",
+      description: "Rescue meals on 5 consecutive days",
       earned: streak >= 5,
     },
     {
       id: "mystery-champ",
-      name: "Mystery Champ",
-      description: "Complete a Mystery Basket challenge",
+      name: "Mission Ace",
+      description: "Complete a cupboard mission",
       earned: mysteryCount >= 1,
     },
   ];

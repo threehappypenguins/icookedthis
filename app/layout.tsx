@@ -23,7 +23,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "I cooked this",
   description:
-    "Pantry-first recipe search with allergen filtering, streaks, and chef levels.",
+    "I cooked this — field kit for the Pantry Rescue Chef. Turn cupboard leftovers into allergen-safe meals and cut food waste.",
   applicationName: "I cooked this",
   icons: {
     icon: [

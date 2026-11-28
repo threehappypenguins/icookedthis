@@ -54,7 +54,7 @@ export default function MysteryPage() {
 
   const findRecipes = () => {
     const ids = picks.map((p) => p.id);
-    // Keep the full pantry; only narrow the search to this basket.
+    // Keep the full pantry; only narrow the search to this mission.
     setPantry((prev) => ({
       ...prev,
       searchIds: ids,
@@ -67,15 +67,15 @@ export default function MysteryPage() {
     <PageContainer>
       <header className="mb-6 md:mb-8">
         <h1 className="font-heading text-3xl font-semibold tracking-tight md:text-4xl">
-          Mystery Basket
+          Missions
         </h1>
         <p className="mt-1 text-muted-foreground md:text-lg">
-          Chopped-style challenge: three random ingredients from your pantry.
+          Cupboard challenge: rescue a meal from three random pantry ingredients.
         </p>
       </header>
 
       {!ready ? (
-        <p className="text-muted-foreground">Drawing your basket…</p>
+        <p className="text-muted-foreground">Drawing your mission…</p>
       ) : picks.length < 3 ? (
         <div className="mx-auto max-w-md space-y-3 rounded-2xl border border-border bg-card p-6 text-center">
           <p className="font-heading text-lg font-semibold">Need more pantry food</p>
@@ -113,12 +113,12 @@ export default function MysteryPage() {
               Reroll
             </Button>
             <Button type="button" className="min-h-11 sm:min-w-56" onClick={findRecipes}>
-              Find recipes for this basket
+              Find recipes for this mission
             </Button>
           </div>
           <p className="mt-4 text-center text-xs text-muted-foreground md:text-sm">
-            Completing a basket via &quot;I cooked this&quot; earns bonus points and the Mystery
-            Champ badge.
+            Completing a mission via &quot;I cooked this&quot; earns bonus points and the Mission
+            Ace badge.
           </p>
         </>
       )}

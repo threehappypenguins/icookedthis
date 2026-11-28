@@ -98,36 +98,36 @@ describe("points and streak bonus", () => {
 });
 
 describe("levels", () => {
-  it("starts as Kitchen Newbie", () => {
-    assert.equal(getChefLevel(0).name, "Kitchen Newbie");
+  it("starts as Rookie Rescuer", () => {
+    assert.equal(getChefLevel(0).name, "Rookie Rescuer");
   });
 
   it("promotes at thresholds", () => {
-    assert.equal(getChefLevel(30).name, "Line Cook");
-    assert.equal(getChefLevel(80).name, "Sous Chef");
-    assert.equal(getChefLevel(150).name, "Head Chef");
+    assert.equal(getChefLevel(30).name, "Pantry Scout");
+    assert.equal(getChefLevel(80).name, "Rescue Chef");
+    assert.equal(getChefLevel(150).name, "Lead Rescuer");
   });
 
   it("reports progress to next level", () => {
     const p = levelProgress(15);
-    assert.equal(p.level.name, "Kitchen Newbie");
-    assert.equal(p.next?.name, "Line Cook");
+    assert.equal(p.level.name, "Rookie Rescuer");
+    assert.equal(p.next?.name, "Pantry Scout");
     assert.equal(p.pointsNeeded, 15);
   });
 });
 
 describe("badges", () => {
-  it("earns First Meal after one cook", () => {
+  it("earns First Rescue after one cook", () => {
     const badges = computeBadges([cook("2026-11-28")]);
     assert.equal(badges.find((b) => b.id === "first-meal")?.earned, true);
   });
 
-  it("earns Mystery Champ from mystery cook", () => {
+  it("earns Mission Ace from mission cook", () => {
     const badges = computeBadges([cook("2026-11-28", "Challenge", { fromMystery: true })]);
     assert.equal(badges.find((b) => b.id === "mystery-champ")?.earned, true);
   });
 
-  it("earns 5-Night Streak", () => {
+  it("earns 5-Day Streak", () => {
     const cooked = [
       cook("2026-11-24"),
       cook("2026-11-25"),
