@@ -6,24 +6,37 @@ export default function HomePage() {
   return (
     <div className="flex flex-1 flex-col">
       <section className="relative min-h-[78dvh] w-full overflow-hidden md:min-h-[85dvh]">
-        <Image
-          src="/placeholders/hero.svg"
-          alt=""
-          fill
-          priority
-          className="object-cover"
-          sizes="100vw"
+        <div
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_10%,oklch(0.88_0.08_55)_0%,transparent_50%),radial-gradient(ellipse_at_90%_80%,oklch(0.82_0.08_165)_0%,transparent_45%),linear-gradient(160deg,oklch(0.94_0.04_55)_0%,oklch(0.97_0.02_70)_40%,oklch(0.92_0.05_30)_100%)]"
+          aria-hidden
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/75 to-background/20 md:bg-gradient-to-r md:from-background md:via-background/80 md:to-transparent" />
+        <div
+          className="pointer-events-none absolute -right-[12%] top-[8%] h-[70vmin] w-[70vmin] opacity-[0.22] md:-right-[4%] md:top-[5%] md:h-[85vmin] md:w-[85vmin] md:opacity-[0.28]"
+          aria-hidden
+        >
+          <Image
+            src="/logo.png"
+            alt=""
+            fill
+            priority
+            className="object-contain animate-[hero-float_8s_ease-in-out_infinite]"
+            sizes="85vmin"
+          />
+        </div>
+        <div
+          className="pointer-events-none absolute -left-[10%] bottom-[-8%] h-[40vmin] w-[40vmin] rounded-full bg-sage/25 blur-3xl md:h-[50vmin] md:w-[50vmin]"
+          aria-hidden
+        />
+
         <div className="relative z-10 mx-auto flex min-h-[78dvh] w-full max-w-6xl flex-col justify-end px-4 pb-12 pt-20 md:min-h-[85dvh] md:justify-center md:px-6 md:pb-16 lg:px-8">
-          <div className="max-w-xl md:max-w-2xl">
-            <div className="mb-5 flex items-center gap-3 md:mb-6">
+          <div className="max-w-xl animate-[hero-rise_0.9s_ease-out_both] md:max-w-2xl">
+            <div className="mb-5 md:mb-6">
               <Image
                 src="/logo.png"
                 alt="I cooked this logo"
-                width={80}
-                height={80}
-                className="size-16 md:size-24"
+                width={112}
+                height={112}
+                className="size-20 md:size-28"
                 priority
               />
             </div>
