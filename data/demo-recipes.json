@@ -1,0 +1,83 @@
+[
+  {
+    "id": 900001,
+    "title": "Tomato Garlic Pasta",
+    "image": "/placeholders/recipe-1.svg",
+    "readyInMinutes": 25,
+    "sourceUrl": "https://spoonacular.com/food-api",
+    "sourceName": "Demo Kitchen",
+    "usedIngredientCount": 3,
+    "missedIngredientCount": 1,
+    "usedIngredients": [
+      { "name": "tomato" },
+      { "name": "garlic" },
+      { "name": "pasta" }
+    ],
+    "missedIngredients": [{ "name": "parmesan" }]
+  },
+  {
+    "id": 900002,
+    "title": "Chicken Rice Bowl",
+    "image": "/placeholders/recipe-2.svg",
+    "readyInMinutes": 35,
+    "sourceUrl": "https://spoonacular.com/food-api",
+    "sourceName": "Demo Kitchen",
+    "usedIngredientCount": 3,
+    "missedIngredientCount": 2,
+    "usedIngredients": [
+      { "name": "chicken" },
+      { "name": "rice" },
+      { "name": "onion" }
+    ],
+    "missedIngredients": [{ "name": "soy sauce" }, { "name": "broccoli" }]
+  },
+  {
+    "id": 900003,
+    "title": "Veggie Egg Scramble",
+    "image": "/placeholders/recipe-3.svg",
+    "readyInMinutes": 15,
+    "sourceUrl": "https://spoonacular.com/food-api",
+    "sourceName": "Demo Kitchen",
+    "usedIngredientCount": 4,
+    "missedIngredientCount": 0,
+    "usedIngredients": [
+      { "name": "egg" },
+      { "name": "spinach" },
+      { "name": "tomato" },
+      { "name": "cheese" }
+    ],
+    "missedIngredients": []
+  },
+  {
+    "id": 900004,
+    "title": "Black Bean Tacos",
+    "image": "/placeholders/recipe-1.svg",
+    "readyInMinutes": 20,
+    "sourceUrl": "https://spoonacular.com/food-api",
+    "sourceName": "Demo Kitchen",
+    "usedIngredientCount": 3,
+    "missedIngredientCount": 1,
+    "usedIngredients": [
+      { "name": "black beans" },
+      { "name": "tortilla" },
+      { "name": "salsa" }
+    ],
+    "missedIngredients": [{ "name": "avocado" }]
+  },
+  {
+    "id": 900005,
+    "title": "Lemon Salmon with Broccoli",
+    "image": "/placeholders/recipe-2.svg",
+    "readyInMinutes": 30,
+    "sourceUrl": "https://spoonacular.com/food-api",
+    "sourceName": "Demo Kitchen",
+    "usedIngredientCount": 3,
+    "missedIngredientCount": 1,
+    "usedIngredients": [
+      { "name": "salmon" },
+      { "name": "lemon" },
+      { "name": "broccoli" }
+    ],
+    "missedIngredients": [{ "name": "olive oil" }]
+  }
+]

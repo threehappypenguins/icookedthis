@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="I cooked this logo placeholder">
+  <rect width="160" height="160" rx="32" fill="#E85D4C"/>
+  <ellipse cx="80" cy="96" rx="48" ry="14" fill="#2F3E46"/>
+  <path d="M40 96c0-28 18-48 40-48s40 20 40 48" fill="#F4A261"/>
+  <rect x="72" y="36" width="16" height="20" rx="4" fill="#2F3E46"/>
+  <text x="80" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#2F3E46">LOGO</text>
+</svg>
